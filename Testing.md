@@ -5,30 +5,42 @@
 - Library for very easy mocking of Python objects.
 - [ :computer: github.com/bkabrda/flexmock](https://github.com/bkabrda/flexmock), [ :scroll: documentation](https://flexmock.readthedocs.io/)
 - ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/flexmock.svg), [![PyPI](https://img.shields.io/pypi/v/flexmock.svg)](https://pypi.org/project/flexmock/), [:package: fedora packages](https://src.fedoraproject.org/rpms/python-flexmock)
-- :heavy_plus_sign:
-    - Allows specifying multiple attributes and methods together. Example of `git.Repo` mock:
-    ```python
-    flexmock(
-        active_branch="branch",
-        working_dir="example/path",
-        remote=lambda: flexmock(urls=["http://example/url"]),
-    )
-    ```
-    - Easy checking of calls, replacing of the method implementation:
-    ```python
+- Allows specifying multiple attributes and methods together. Example of `git.Repo` mock:
+```python
+mocked_object = flexmock(
+    active_branch="branch",
+    working_dir="example/path",
+    remote=lambda: flexmock(urls=["http://example/url"]),
+)
+```
+- Easy checking of calls, replacing of the method implementation:
+```python
+mocked_object = (
     flexmock()
     .should_receive("get_project")
     .with_args(repo="repo", namespace="namespace")
     .replace_with(lambda repo, namespace: flexmock())
     .mock()
-    ```
-    - Overwritting existing objects:
-    ```python
+)
+```
+- Overwritting existing objects:
+```python
+MockedRepo = (
     flexmock(git.Repo)
     .should_receive("remote")
     .replace_with(lambda: flexmock(urls=["http://example/url"]))
     .mock()
-    ```
-- :heavy_minus_sign: :
-    - Mocking of the imports.
+)
+repo = MockedRepo()
+```
+- Mocking of the imports (objects/functions used somewhere in the code) -- same syntax, but you do not need to finalize with `.mock()`:
+
+```python
+flexmock(
+    git,
+    Repo=flexmock(
+        active_branch="branch", remote=lambda: flexmock(urls=["git/url"])
+    ),
+)
+```
 
