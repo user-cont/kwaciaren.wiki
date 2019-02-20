@@ -44,3 +44,8 @@ flexmock(
 )
 ```
 
+# TOX
+
+- Test command line tool with support to check against multiple Python versions/interpreters.
+- [ :computer: github.com/tox-dev/tox/](https://github.com/tox-dev/tox/), [ :scroll: documentation](https://tox.readthedocs.io/)
+- ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/tox.svg), [![PyPI](https://img.shields.io/pypi/v/tox.svg)](https://pypi.org/project/tox/), [:package: fedora packages](https://src.fedoraproject.org/rpms/python-tox)
