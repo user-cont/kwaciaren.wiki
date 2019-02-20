@@ -10,3 +10,7 @@
 :heavy_minus_sign: 
 - Not compatible with packaging (`setup.py`, `setup.cfg`, distributions).
 - "Windows is a first-class citizen, in our world."
+
+## More information about pipenv:
+- [How to use pipenv in your python project](https://jcutrer.com/python/pipenv-pipfile)
+- [Pipenv: promises a lot, delivers very little](https://chriswarrick.com/blog/2018/07/17/pipenv-promises-a-lot-delivers-very-little/)
