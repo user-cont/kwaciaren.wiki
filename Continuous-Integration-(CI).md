@@ -136,7 +136,7 @@ node('userspace-containerization'){
 ```
 
 3. Run tests in parallel.
-Jenkins pipleline allows you to run your test suite in [parallel](https://jenkins.io/blog/2018/07/02/whats-new-declarative-piepline-13x-sequential-stages/).
+Jenkins pipeline allows you to run your test suite in [parallel](https://jenkins.io/blog/2018/07/02/whats-new-declarative-piepline-13x-sequential-stages/).
 
 You can define all your stages
 ```Groovy
