@@ -139,7 +139,7 @@ node('userspace-containerization'){
 Jenkins pipleline allows you to run your test suite in [parallel](https://jenkins.io/blog/2018/07/02/whats-new-declarative-piepline-13x-sequential-stages/).
 
 You can define all your stages
-```
+```Groovy
 stage('Run Tests') {
     parallel {
         stage('Unit tests') {
