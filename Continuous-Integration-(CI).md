@@ -25,15 +25,18 @@ This section provides simple tutorial how to setup CI on a project using [Jenkin
    * *Definition:* Pipeline script from SCM
    * *SCM:* Git
        - Repositories: upstream repo (e.g. https://github.com/user-cont/conu/)
-       - Credentials: -none-
+       - Credentials: `CentOS CI Github Account`
+       - Select `Advanced`
+            * Name: `origin`
+            * Refspec: `+refs/pull/*:refs/remotes/origin/pr/*`
        - Branches to build
-            * Branch Specifier (blank for 'any'): */master
+            * Branch Specifier (blank for 'any'): `${ghprbActualCommit}`
        - Git executable: Default
        - Repository browser: (Auto)
    * *Script Path:* Jenkinsfile
-   * And leave lightweight checkout *checked*.
+   * And **uncheck** lightweight checkout.
 7. Save
-8. Follow instruction in https://wiki.centos.org/QaWiki/CI/GithubIntegration section *Mode 2: Trigger a build for each Pull Request* to add webhooks to you github project.
+8. Follow instruction in https://wiki.centos.org/QaWiki/CI/GithubIntegration section *Mode 2: Trigger a build for each Pull Request* to add webhooks to you GitHub project.
 
 
 ## Trigger for each commit to master
@@ -59,7 +62,7 @@ This section provides simple tutorial how to setup CI on a project using [Jenkin
    * *Script Path:* Jenkinsfile
    * And leave lightweight checkout *checked*.
 7. Save
-8. Follow instruction in https://wiki.centos.org/QaWiki/CI/GithubIntegration section *Mode 1: Trigger on Every Commit* to add webhooks to you github project.
+8. Follow instruction in https://wiki.centos.org/QaWiki/CI/GithubIntegration section *Mode 1: Trigger on Every Commit* to add webhooks to your GitHub project.
 
 ### Add status badge into GitHub `README.md`
 1. Log into https://ci.centos.org
