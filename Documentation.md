@@ -22,6 +22,9 @@ https://pages.github.com/
 - Markdown 
 - (small plus) we can have `<orgname>.github.io` with general info about our team activities in upstream (links to all projects, talks, summer coding etc.)
 
+:heavy_minus_sign:
+- We have to build and publish ourselves
+
 ### readthedocs.io
 :heavy_plus_sign:
 - Documentation can be generated and stored in the same repository as source code
@@ -29,6 +32,7 @@ https://pages.github.com/
 
 :heavy_minus_sign:
 - All our projects have dedicated domains e.g conu.readthedocs.io
-- We have to use .rst, see snippet from readthedocs web:
+  - for packit, we can use packit.dev and redirect
+- We have to use .rst, see the snippet from readthedocs web:
 *Markdown doesn’t support a lot of the features of Sphinx, like inline markup and directives. However, it works for basic prose content. reStructuredText is the preferred format for technical documentation, please read [this blog post](http://ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/) for motivation*
-- currently readthedocs.io doesn't allow installing packages using installer other than pip, which means if building fails because of any package we cannot do much with it. It happend in conu with enum34 package.
+- currently, readthedocs.io doesn't allow installing packages using installer other than pip, which means if building fails because of any package we cannot do much with it. It happend in conu with enum34 package.
