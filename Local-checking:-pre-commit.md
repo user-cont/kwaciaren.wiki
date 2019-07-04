@@ -53,3 +53,4 @@ repos:
     -   id: mypy
         args: [--no-strict-optional, --ignore-missing-imports]
 ```
+- to update the config run `pre-commit autoupdate`
