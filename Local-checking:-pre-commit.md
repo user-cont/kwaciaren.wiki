@@ -31,7 +31,7 @@ Trim Trailing Whitespace.................................................Passed
 ```yaml
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v2.1.0
+    rev: v2.2.3
     hooks:
     - id: check-added-large-files
     - id: check-ast
@@ -48,7 +48,7 @@ repos:
     - id: black
       language_version: python3.6
 -   repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v0.670
+    rev: v0.711
     hooks:
     -   id: mypy
         args: [--no-strict-optional, --ignore-missing-imports]
