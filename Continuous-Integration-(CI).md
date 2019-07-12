@@ -20,7 +20,7 @@ This section provides simple tutorial how to setup CI on a project using [Jenkin
    * Add github usernames of people in our team into ‘Admin list’. An admin can (re-)trigger tests and when (s)he creates a PR the tests are triggered automatically, while other people’s PR need to be verified & triggered by an admin in order to not run any hostile code on a node.
    * Check ‘Use github hooks for build triggering’
    * Click ‘Advanced’ and put `.*\[test\].*` into ‘Trigger phrase’. This allows you to (re-)trigger tests in a PR by putting “[test]” (brackets included) into a comment in the PR.
-   * Add user-cont into `List of organizations. Their members will be whitelisted.` and check `Allow members of whitelisted organizations as admins`
+   * Add `user-cont` or `packit-service` into `List of organizations. Their members will be whitelisted.` and check `Allow members of whitelisted organizations as admins`
 6. Pipeline tab:
    * *Definition:* Pipeline script from SCM
    * *SCM:* Git
