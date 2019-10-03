@@ -52,27 +52,27 @@ This section is a collection of the tricks which our team finds out during writi
 
 Let's say we have a class like this with one simple method.
 
-```
+```python
 class Plane:
     def fly(self, from, to):
         pass
 ```
 
 And you call it somewhere in your code like this:
-```
+```python
 plane = Plane()
 Plane.fly('OPO', 'BTS')
 ```
 
 You might want to use flexmock to check whether this method was called at least once, with specific arguments.
 
-```
+```python
 flexmock(Plane).should_receive('fly').with_args(from='OPO', to='BTS').once()
 ``` 
 
 Unfortunately, this would not work, because if you use `kwargs` in tests you have to use them also in the code which you are testing, so:
 
-```
+```python
 plane = Plane()
 Plane.fly(from='OPO', to='BTS')
 ```
