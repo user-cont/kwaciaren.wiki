@@ -1,7 +1,7 @@
 # Checkers/linters/formatters & pre-commit
 
 To make sure our code is PEP 8 compliant, we use:
-* [black code formatter](https://github.com/ambv/black)
+* [black code formatter](https://github.com/psf/black)
 * [Flake8 code linter](http://flake8.pycqa.org)
 * [mypy static type checker](http://mypy-lang.org)
 
